@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">Money Earning App</string>
+    <string name="title_activity_main">Money Earning App</string>
+    <string name="package_name">com.moneyearning.app</string>
+    <string name="custom_url_scheme">com.moneyearning.app</string>
+</resources>

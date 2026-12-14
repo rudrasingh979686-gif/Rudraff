@@ -1,0 +1,6 @@
+{
+  "name": "Money Earning App",
+  "description": "Dark gaming-style rewarded video earning platform with transparent 50/50 net ad revenue sharing, server-verified AdMob-compliant rewards, UPI and bank withdrawals, and an admin treasury console.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
